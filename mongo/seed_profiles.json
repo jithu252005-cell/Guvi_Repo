@@ -1,0 +1,8 @@
+[
+    {
+        "user_id": 1,
+        "bio": "Hello, I am a sample user.",
+        "email": "sample@example.com",
+        "updated_at": "2023-10-01T12:00:00Z"
+    }
+]
